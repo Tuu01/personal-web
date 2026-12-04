@@ -218,7 +218,10 @@ export const PullQuote = ({ quote, name, role }) => (
 );
 
 /* Dense thumbnail grid (matches home listing) + lightbox */
-export const Gallery = ({ images = [] }) => {
+/* tall: phone screens, in a narrower grid at their own shape (no crop).
+   wide: 16:10 thumbnails. An image may carry its own thumb (the whole screen
+   fitted in); the lightbox always opens src. */
+export const Gallery = ({ images = [], tall = false, wide = false }) => {
   const [active, setActive] = useState(null);
   const closeButtonRef = useRef(null);
   const previouslyFocusedRef = useRef(null);
@@ -251,21 +254,21 @@ export const Gallery = ({ images = [] }) => {
 
   return (
     <>
-      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2 sm:gap-3">
+      <div className={`grid gap-2 sm:gap-3 ${tall ? "grid-cols-3 sm:grid-cols-4 md:grid-cols-6" : "grid-cols-2 sm:grid-cols-3 md:grid-cols-4"}`}>
         {images.map((img, i) => (
           <button
             key={img.src}
             type="button"
             onClick={() => setActive(img.src)}
-            className="group block w-full aspect-[3/2] overflow-hidden rounded-[3px] border border-black/10 bg-neutral-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+            className={`group block w-full ${tall ? "aspect-[390/844]" : wide ? "aspect-[16/10]" : "aspect-[3/2]"} overflow-hidden rounded-[3px] border border-black/10 bg-neutral-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold`}
             aria-label={img.alt || `Open image ${i + 1}`}
           >
             <motion.img
               layoutId={reduceMotion ? undefined : `gallery-image-${img.src}`}
-              src={img.src}
+              src={img.thumb || img.src}
               alt={img.alt || `Project image ${i + 1}`}
               loading="lazy"
-              className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.05]"
+              className={`h-full w-full object-cover ${tall ? "object-top" : ""} transition-transform duration-500 group-hover:scale-[1.05]`}
             />
           </button>
         ))}

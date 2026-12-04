@@ -3,10 +3,10 @@ import PageShell from "../components/PageShell";
 import RoomStage from "../room/RoomStage";
 import { Arrow } from "../brand/Arrow";
 
-// Proof row. 332+ has no "as of" date yet, so none is shown.
+// Proof row. 400+ bookings: the total as of December 2026.
 const proof = [
   {
-    title: "332+ bookings",
+    title: "400+ bookings",
     text: "Booking platform I designed and built for The Nail Fairy, a family nail business. Live at 2 locations.",
     link: { label: "The Nail Fairy case study", to: "/work/nail-fairy" },
   },
@@ -38,11 +38,11 @@ const selected = [
   },
   {
     to: "/work/nail-fairy",
-    image: "/assets/projects/NFBooking/N2.webp",
-    alt: "The Nail Fairy booking platform screens",
+    image: "/assets/projects/NFBooking/v2/card.webp",
+    alt: "The Nail Fairy site on desktop and the Hollywood Nails site on a phone",
     meta: "Paid client work · Design + engineering · 2025–2026",
-    title: "From paper bookings to a live platform",
-    text: "A booking platform for a family-run nail business, designed and built end to end. Live across two locations, 332+ appointments booked.",
+    title: "One booking platform, two salons",
+    text: "Built for a family-run nail business and run live for a year, then rebuilt as two branded sites and a staff panel when the owner's second salon needed different rules.",
     tags: ["React", "Node", "MongoDB"],
     links: [
       { label: "Engineering", to: "/work/nail-fairy#engineering" },

@@ -32,7 +32,7 @@ const ZONE_COPY = {
       "Software built and shipped. Each object holds one kind of work; click it to open its projects.",
     items: {
       "Web apps":
-        "Monitors · The Nail Fairy: React, Node and MongoDB booking platform, live across 2 locations, 332+ appointments",
+        "Monitors · The Nail Fairy: React, Node and MongoDB booking platform, live across 2 locations, 400+ bookings",
       "Mobile apps":
         "Phone · Badminton Queue: Next.js and Firestore; scores all 210 possible games in under 0.5 ms",
       "Earlier work": "File holder · NSMS: desktop salon management system (C#, SQL Server)",
