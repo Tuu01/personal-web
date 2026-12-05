@@ -1,6 +1,6 @@
 // src/pages/BadmintonQueue.jsx
 import React from "react";
-import CraftLayout from "./CraftLayout";
+import CraftLayout from "../components/CraftLayout";
 import {
   Chapter,
   Prose,
@@ -19,13 +19,13 @@ const PARTS = [
 ];
 
 const galleryImages = [
-  { src: "/assets/projects/BadmintonQueue/bq1.webp", alt: "Home screen and the live session" },
-  { src: "/assets/projects/BadmintonQueue/bq2.webp", alt: "Courts in play and the live queue" },
-  { src: "/assets/projects/BadmintonQueue/bq3.webp", alt: "Your rating and the club’s skill bands" },
-  { src: "/assets/projects/BadmintonQueue/bq4.webp", alt: "The mixing and attendance boards" },
-  { src: "/assets/projects/BadmintonQueue/bq5.webp", alt: "Check-in and creating a session" },
-  { src: "/assets/projects/BadmintonQueue/bq6.webp", alt: "Player roster and the organiser hub" },
-  { src: "/assets/projects/BadmintonQueue/bq7.webp", alt: "Past sessions and match history" },
+  { src: "/assets/projects/badminton-queue/bq1.webp", alt: "Home screen and the live session" },
+  { src: "/assets/projects/badminton-queue/bq2.webp", alt: "Courts in play and the live queue" },
+  { src: "/assets/projects/badminton-queue/bq3.webp", alt: "Your rating and the club’s skill bands" },
+  { src: "/assets/projects/badminton-queue/bq4.webp", alt: "The mixing and attendance boards" },
+  { src: "/assets/projects/badminton-queue/bq5.webp", alt: "Check-in and creating a session" },
+  { src: "/assets/projects/badminton-queue/bq6.webp", alt: "Player roster and the organiser hub" },
+  { src: "/assets/projects/badminton-queue/bq7.webp", alt: "Past sessions and match history" },
 ];
 
 const BadmintonQueue = () => (
@@ -39,7 +39,7 @@ const BadmintonQueue = () => (
     liveLabel="Try the live demo"
     tags={["Product Design", "UX Audit", "Algorithm Design", "Next.js"]}
     lead="A match-running app for a Saturday badminton club: it decides who plays next, builds even teams, and settles the argument that used to happen every week."
-    heroImage="/assets/projects/BadmintonQueue/bq0.webp"
+    heroImage="/assets/projects/badminton-queue/bq0.webp"
     heroAlt="Badminton Queue: personal page, live session, and home screen"
     meta={{
       role: "Sole designer & developer",
@@ -52,8 +52,8 @@ const BadmintonQueue = () => (
         sound, so it waits for play rather than autoplaying muted. */}
     <figure className="flex flex-col gap-2">
       <video
-        src="/assets/projects/BadmintonQueue/bq-film.mp4"
-        poster="/assets/projects/BadmintonQueue/bq-film-poster.webp"
+        src="/assets/projects/badminton-queue/bq-film.mp4"
+        poster="/assets/projects/badminton-queue/bq-film-poster.webp"
         width="1920"
         height="1080"
         controls
@@ -135,7 +135,7 @@ const BadmintonQueue = () => (
           </p>
         </Prose>
         <FullImage
-          src="/assets/projects/BadmintonQueue/bq2.webp"
+          src="/assets/projects/badminton-queue/bq2.webp"
           alt="Courts in play and the live queue with a suggested match"
           caption="A suggested match, and the queue it came from"
         />
@@ -191,7 +191,7 @@ const BadmintonQueue = () => (
           </p>
         </Prose>
         <FullImage
-          src="/assets/projects/BadmintonQueue/bq1.webp"
+          src="/assets/projects/badminton-queue/bq1.webp"
           alt="Home screen and the live session"
           caption="Home and the live session: the two screens almost everyone sees"
         />
@@ -226,12 +226,12 @@ const BadmintonQueue = () => (
         <TwoUp
           items={[
             {
-              src: "/assets/projects/BadmintonQueue/bq5.webp",
+              src: "/assets/projects/badminton-queue/bq5.webp",
               alt: "Check-in and creating a session",
               caption: "Organiser: check people in, set a session up",
             },
             {
-              src: "/assets/projects/BadmintonQueue/bq7.webp",
+              src: "/assets/projects/badminton-queue/bq7.webp",
               alt: "Past sessions and match history",
               caption: "Past sessions: what filled the empty mid-week screen",
             },
@@ -280,7 +280,7 @@ const BadmintonQueue = () => (
       label="AI Video Platform"
       title="AI-generated video for restaurants"
       text="A user-centred design study with Splento."
-      image="/assets/projects/AIPlatform/aip0.webp"
+      image="/assets/projects/splento/aip0.webp"
       alt="AI video platform"
     />
   </CraftLayout>

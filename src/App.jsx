@@ -7,7 +7,7 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import { VisualBrand, VisualIndex } from "./pages/Visual";
 import BadmintonQueue from "./pages/BadmintonQueue";
-import NailFairy from "./pages/Bookingweb";
+import NailFairy from "./pages/NailFairy";
 import Splento from "./pages/Splento";
 import Nsms from "./pages/Nsms";
 import Game2D from "./pages/Game2D";

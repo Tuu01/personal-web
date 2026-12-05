@@ -23,7 +23,7 @@ dist-ssr
 *.sln
 *.sw?
 
-# Design handoff and asset packs (source files, 60–130 MB zips). The site
-# uses copies in public/room and src/room/data.
-/assets/
-/tuu-portfolio-handoff/
+# Source material, kept local: brand decks, asset packs (60–130 MB zips),
+# the room handoff (Blender file, data) and draft notes. The site uses
+# copies in public/ and src/room/data.
+/source/

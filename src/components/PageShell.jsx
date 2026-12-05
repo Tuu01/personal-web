@@ -1,5 +1,5 @@
-import Navbar from "../sections/Navbar";
-import Footer from "../sections/Footer";
+import Navbar from "./Navbar";
+import Footer from "./Footer";
 import BackLink from "./BackLink";
 
 // Header, content, footer. Every route but the case studies uses this

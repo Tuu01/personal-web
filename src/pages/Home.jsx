@@ -25,7 +25,7 @@ const proof = [
 const selected = [
   {
     to: "/work/badminton-queue",
-    image: "/assets/projects/BadmintonQueue/bq0.webp",
+    image: "/assets/projects/badminton-queue/bq0.webp",
     alt: "Badminton Queue screens: personal page, live session and home",
     meta: "Live product · Design + engineering · 2026",
     title: "A fair game, every Saturday",
@@ -38,7 +38,7 @@ const selected = [
   },
   {
     to: "/work/nail-fairy",
-    image: "/assets/projects/NFBooking/v2/card.webp",
+    image: "/assets/projects/nail-fairy/v2/card.webp",
     alt: "The Nail Fairy site on desktop and the Hollywood Nails site on a phone",
     meta: "Paid client work · Design + engineering · 2025–2026",
     title: "One booking platform, two salons",
@@ -51,7 +51,7 @@ const selected = [
   },
   {
     to: "/work/splento",
-    image: "/assets/projects/AIPlatform/aip0.webp",
+    image: "/assets/projects/splento/aip0.webp",
     alt: "AI video platform for restaurants, prototype screens",
     meta: "UX research · With Splento · 2026",
     title: "AI video platform for restaurants",

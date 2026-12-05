@@ -11,7 +11,7 @@ import { NotFound } from "./Placeholder";
 const decks = [
   {
     id: "nail-fairy",
-    dir: "/assets/projects/NailFairyBrand",
+    dir: "/assets/projects/brand-nail-fairy",
     name: "Nail Fairy",
     title: "Nail Fairy · brand identity",
     text: "Walk-in nails at Darley Street Market, Bradford, since 2004. A retro sticker look: cream and pink grounds, burgundy ink, a fairy mascot, and a solid burgundy shadow under everything raised.",
@@ -37,7 +37,7 @@ const decks = [
   },
   {
     id: "hollywood-nails",
-    dir: "/assets/projects/HollywoodBrand",
+    dir: "/assets/projects/brand-hollywood",
     name: "Hollywood Nails",
     title: "Hollywood Nails · brand identity",
     text: "Statement and event nails at 71 Kirkgate, Bradford. Black leads, gold is the only accent, and the serif lettering echoes the logo, with a star that hides in the name.",
@@ -73,7 +73,7 @@ const decks = [
 
 // My own brand, from the brand asset pack. Pieces that come in light and dark
 // follow the site theme.
-const TB = "/assets/projects/TuuBrand";
+const TB = "/assets/projects/brand-tuu";
 const ownItems = (t) => [
   { key: "summary", full: `${TB}/brand-summary.webp`, thumb: `${TB}/brand-summary-800.webp`, w: 1600, h: 2264, alt: "One-page brand summary: positioning, voice, logo, light and dark colours, type, patterns, layout and motion", caption: "Brand summary: the one-page rules" },
   { key: "avatar", full: `${TB}/${t === "dark" ? "avatar-reversed" : "avatar"}.webp`, w: 1024, h: 1024, alt: "The [t]¹⁰ monogram avatar", caption: "[t]¹⁰ monogram: avatar and favicon, 16 to 1024 px" },

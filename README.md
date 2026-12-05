@@ -35,18 +35,26 @@ npm run dev        # http://localhost:5173
 
 ```
 src/
+  pages/        # One file per route: Home, About, Contact, Visual, and the
+                # case studies (BadmintonQueue, NailFairy, Splento, Nsms,
+                # Game2D, Clicker; the clicker's 3D viewer is in pages/clicker/)
+  components/   # Page shell, navbar, footer, back link, case-study layout
+                # and its building blocks, scroll handling
   room/         # The 3D room: data (objects.json, cameras.json from the handoff),
                 # camera maths, the R3F scene (lazy-loaded) and the panel
-  pages/        # Routes: home, /work/*, /about, /contact, /visual
-  components/   # Page shell, case-study primitives, scroll handling
-  sections/     # Header and footer
-  brand/        # Wordmark, monogram, arrow
-  lib/          # Theme (day / night) and public contact details
+  brand/        # Wordmark, arrow
+  lib/          # Theme (day / night), contact details, back-link trail
   __tests__/    # Vitest + Testing Library tests
-public/room/    # tuu-room.glb (meshopt) and the overview posters
+public/
+  room/                 # tuu-room.glb (meshopt) and the overview posters
+  assets/projects/<page>/  # Images and video per page, named after the route
+                           # (nail-fairy, badminton-queue, brand-hollywood...)
+  assets/about/         # Portrait
+  CV/                   # The CV PDF linked from the navbar
+source/         # Not in git: brand decks, asset packs, room handoff, notes
 ```
 
-The room model and camera data come from `tuu-portfolio-handoff/` (built in Blender with
+The room model and camera data come from `source/room-handoff/` (built in Blender with
 `room/tuu_room_blender.py`). To update the room, export a new `tuu-room.opt.glb` and copy it to
 `public/room/tuu-room.glb`; if cameras or objects change, copy `data/objects.json` and
 `data/cameras.json` to `src/room/data/`.

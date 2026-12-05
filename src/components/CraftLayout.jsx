@@ -1,7 +1,7 @@
 import { motion, useReducedMotion } from "framer-motion";
-import PageShell from "../components/PageShell";
+import PageShell from "./PageShell";
 import { Link, useLocation } from "react-router-dom";
-import { PartSwitch, PartsProvider, Reveal } from "../components/CaseStudy";
+import { PartSwitch, PartsProvider, Reveal } from "./CaseStudy";
 
 const EASE = [0.22, 1, 0.36, 1];
 

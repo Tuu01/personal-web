@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /* [tuu]¹⁰|1024 brand tokens. Values come from the design system
-   (tuu-portfolio-handoff/canvas/project/ds/tuu/tokens.json). Light is the
+   (source/room-handoff/canvas/project/ds/tuu/tokens.json). Light is the
    default; [data-theme="dark"] on <html> swaps every token at once, so
    components only ever name the token, never the hex. */
 :root {

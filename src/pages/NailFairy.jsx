@@ -1,10 +1,10 @@
-// src/pages/Bookingweb.jsx
+// src/pages/NailFairy.jsx
 // The Nail Fairy case study: version 1 (2025) and the two-salon rebuild
 // (version 2, live December 2026). Copy from docs/nail-fairy-case-study.md,
 // checked against the nsbooking repo. Every screen shows demo data.
 import React from "react";
 import { Link } from "react-router-dom";
-import CraftLayout from "./CraftLayout";
+import CraftLayout from "../components/CraftLayout";
 import {
   Chapter,
   Prose,
@@ -21,7 +21,7 @@ const PARTS = [
   { id: "design", label: "Design", anchors: ["brand"] },
 ];
 
-const V2 = "/assets/projects/NFBooking/v2";
+const V2 = "/assets/projects/nail-fairy/v2";
 
 const SC = `${V2}/screens`;
 
@@ -79,7 +79,7 @@ const v2Staff = [
 ].map(([k, alt]) => ({ src: `${SC}/admin-${k}.webp`, thumb: `${SC}/thumbs/admin-${k}.webp`, alt: `Staff panel, ${alt}. Demo data.` }));
 
 // Version 1: every screen from the original case study.
-const V1 = "/assets/projects/NFBooking";
+const V1 = "/assets/projects/nail-fairy";
 const v1Screens = [
   ["N1", "Version 1 home page"],
   ["N2", "Services by category"],
@@ -123,7 +123,7 @@ const Phones = ({ items }) => (
   </div>
 );
 
-const BookingWebsite = () => (
+const NailFairy = () => (
   <CraftLayout
     index="Engineering · Design"
     parts={PARTS}
@@ -292,7 +292,7 @@ const BookingWebsite = () => (
           className="block overflow-hidden rounded-lg border border-line"
         >
           <img
-            src="/assets/projects/PennyHill/ph-home.webp"
+            src="/assets/projects/penny-hill/ph-home.webp"
             alt="Penny Hill Nail & Spa booking site, home page"
             loading="lazy"
             className="block h-auto w-full"
@@ -460,10 +460,10 @@ const BookingWebsite = () => (
       label="AI Video Platform"
       title="UX for AI-generated restaurant promos"
       text="Mobile-first discovery, lightweight editing, clear licensing."
-      image="/assets/projects/AIPlatform/aip0.webp"
+      image="/assets/projects/splento/aip0.webp"
       alt="AI video platform"
     />
   </CraftLayout>
 );
 
-export default BookingWebsite;
+export default NailFairy;

@@ -2,7 +2,7 @@
 // Every figure here is from the project brief, with how it is known.
 import { Suspense, lazy, useState } from "react";
 import { useReducedMotion } from "framer-motion";
-import CraftLayout from "./CraftLayout";
+import CraftLayout from "../components/CraftLayout";
 import { Chapter, Prose, RelatedProject } from "../components/CaseStudy";
 import { FACES } from "./clicker/faces";
 import { CutAway, Loop } from "./clicker/Diagrams";
@@ -87,7 +87,7 @@ const Printed = () => {
     <div className="grid grid-cols-2 gap-3 sm:gap-4">
       <figure className="flex flex-col gap-2">
         <img
-          src="/clicker/photo.webp"
+          src="/assets/projects/shuttlecock-clicker/photo.webp"
           width="720"
           height="900"
           alt="The printed clicker on a desk: white shuttlecock body, angry face, black ring with a keyring chain"
@@ -98,8 +98,8 @@ const Printed = () => {
       </figure>
       <figure className="flex flex-col gap-2">
         <video
-          src="/clicker/clicking.mp4"
-          poster="/clicker/clicking-poster.webp"
+          src="/assets/projects/shuttlecock-clicker/clicking.mp4"
+          poster="/assets/projects/shuttlecock-clicker/clicking-poster.webp"
           width="720"
           height="900"
           autoPlay={!reduced}
@@ -194,8 +194,8 @@ const Clicker = () => (
     index="Lab"
     area="Made by hand"
     title="Shuttlecock Clicker"
-    heroImage="/clicker/three-faces.webp"
-    heroSrcSet="/clicker/three-faces.webp 1x, /clicker/three-faces@2x.webp 2x"
+    heroImage="/assets/projects/shuttlecock-clicker/three-faces.webp"
+    heroSrcSet="/assets/projects/shuttlecock-clicker/three-faces.webp 1x, /assets/projects/shuttlecock-clicker/three-faces@2x.webp 2x"
     heroAlt="Three clickers in a row with angry, sad and happy faces on the same white shuttlecock body"
     heroCaption="Render from the CAD files (Blender Cycles), not a photo: angry, sad and happy heads on the same body."
     sponsor="Personal project · working physical prototype (v7)"
@@ -251,7 +251,7 @@ const Clicker = () => (
       label="Lab · Games"
       title="A classic side-scroller built from scratch"
       text="A Java platformer with a hand-rolled game loop."
-      image="/assets/projects/Game2D/G1.2.webp"
+      image="/assets/projects/2d-game/G1.2.webp"
       alt="2D game"
     />
   </CraftLayout>
